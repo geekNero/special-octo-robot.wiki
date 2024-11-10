@@ -29,7 +29,8 @@ The tasks appear in a pretty_tree format by default whenever there are any subta
 ### Additional DB
 Another one of my ideas was to create an archive db to move completed tasks to, as they are rarely edited. Just that we'd have to modify the queries to include data from two separate DBs. Shouldn't be an issue as the completed tasks should always appear at the bottom of any listing. So we can simply merge the tasks from the two DBs. NOTE: Currently this is not how completed tasks are shown. 
 
-### Writing more testcases. Currently, all the tests for the application layer are covered. But there should be more testcases covering other layers. I am not sure how we approach this. Maybe we sit together and do this one as it's boring and doing it alone we might miss few essential testcases.
+### Writing more testcases
+Currently, all the tests for the application layer are covered. But there should be more testcases covering other layers. I am not sure how we approach this. Maybe we sit together and do this one as it's boring and doing it alone we might miss few essential testcases.
 Before the next major release, we should probably do that.
 
 ### Centering on a task
