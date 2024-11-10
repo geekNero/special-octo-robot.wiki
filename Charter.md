@@ -20,6 +20,7 @@ My current idea is to use the tree provided by rich and map the required variabl
 This way, the only thing that needs changing is the formatting of the node contents. We would also need to add a conditional for Json but that can be handled separately. 
 
 _Update:_
+
 Final Solution:
 The tasks appear in a pretty_tree format by default whenever there are any subtasks. You can use a pretty_tree or a rich tree by setting the configuration using `devcord --init pretty-tree` False/True. When saving output to a file or displaying it in plain text, the rich tree is used. The package for prettyPrintTree was very flexible so I used the Tree class provided by rich for both rich and pretty-print tree, removing the need for a wrapper. For JSON though I had to write the same logic separately as it was not feasible to have support for in the tree function. 
 
