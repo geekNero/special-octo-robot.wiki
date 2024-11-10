@@ -46,3 +46,11 @@ The plan here is to let users sit on a task just like they do in a directory and
 For Jira there can be a few changes, The first one of em all has to be the task name because it is confusing af to just see the ticket ID. The challenge we will face here is that if the task name changes, we will lose the task. For that, we'll have to use regex while searching through tasks. Also, I am not sure if we remove the issues that no longer exist, but we should probably not worry about it, issues rarely get deleted and the user can worry about them. 
 
 Okay, that's all for now folks. We should be nearing completion of phase 1. But the way ideas keep on popping idk if we'll ever move on to phase 2. I guess we'll have to toughen and cut additional changes so that we can finally move on to the original purpose of devcord.
+
+_Update_
+
+### Unicode support
+Earlier Unicode support boolean was stored in the config file whenever it was created, the issue with this is users can be using any terminal that may or may not have unicode support. 
+Therefore it's better to check for Unicode support every time a command is run. 
+To do this, we simply checked if the value of sys.std.encoding == "utf-8". 
+
