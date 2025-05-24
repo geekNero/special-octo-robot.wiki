@@ -34,3 +34,6 @@ The issue here is that, from experience, some users might prefer the basic view 
 
 I have deviated from the original plan to maintain task level ( similar to how we navigate in terminals using cd ), as even though it allowed us to keep tasks unique on the same level and allowed user to navigate the tree instead of searching through a suggestion list that could often result into an undesired result, the navigation/search was extremely inefficient. So I pivoted to complete navigation instead of search. We now list root level tasks and allow user to navigate them using arrow keys, the user can also access tasks on different levels using arrow keys. This is quicker and allows user to see and pick from the tasks instead of having to remember the task. 
 
+### Devcord Phase 2 ( sessions )
+
+Phase 2 completed for linux
